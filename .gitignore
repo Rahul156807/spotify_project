@@ -1,0 +1,18 @@
+# Ignore common editor / system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignore environment files (if you add any)
+.env
+
+# NOTE: We do NOT ignore 'songs/' or 'covers/' by default here —
+# those hold the app's audio and images and you may want them tracked.
+# If your audio files are large or copyrighted, consider using Git LFS
+# or storing media elsewhere and not committing it to the repo.
